@@ -1,0 +1,8 @@
+| [![en-US](https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/us.png)](../wiki/Home) | [![pl-PL](https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/pl.png)](../wiki/Home-pl-PL) |
+|:---:|:---:|
+
+***
+
+## 👨‍🏫 Base
+- **[🏡 Home](../wiki/Home)**
+- **[🛠️ Frequently Asked Questions and Troubleshooting](../wiki/Frequently-Asked-Questions-and-Troubleshooting)**
