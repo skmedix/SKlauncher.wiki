@@ -1,1 +1,1 @@
-[Download SKlauncher](https://skmedix.pl/sklauncher/download) • [Discord](https://discord.gg/BdCcpDZ)
+[Download SKlauncher](https://skmedix.pl/sklauncher/downloads) • [Discord](https://discord.com/invite/BdCcpDZ)
