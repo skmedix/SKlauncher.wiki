@@ -1,6 +1,7 @@
 # Table of Contents
 - [🌐 Web related](#-web-related)
   - [I can't download SKlauncher: Loading... / Nothing appears](#i-cant-download-sklauncher-loading--nothing-appears)
+  - [Can I migrate my Other Launcher account to SKlauncher?](#can-i-migrate-my-other-launcher-account-to-sklauncher)
   - [I forgot my password](#i-forgot-my-password)
 - [🎲 Launcher related](#-launcher-related)
   - [Can I install SKlauncher in another folder?](#can-i-install-sklauncher-in-another-folder)
@@ -9,6 +10,7 @@
   - [I double click the launcher file and nothing happens](#i-double-click-the-launcher-file-and-nothing-happens)
   - [Launcher starts but closes or keeps loading forever](#launcher-starts-but-closes-or-keeps-loading-forever)
   - [I can't log in](#i-cant-log-in)
+  - [Why my skin/cape hasn't changed?](#why-my-skincape-hasnt-changed)
   - [I installed an experimental version but it doesn't show up](#i-installed-an-experimental-version-but-it-doesnt-show-up)
   - [The Max RAM Usage is empty and there is nothing to choose from](#the-max-ram-usage-is-empty-and-there-is-nothing-to-choose-from)
   - [I can't allocate more than 1 GB](#i-cant-allocate-more-than-1-gb)
@@ -16,6 +18,7 @@
   - [Can I play the Demo mode using my Premium or my SKlauncher account?](#can-i-play-the-demo-mode-using-my-premium-or-my-sklauncher-account)
   - [Can I use mods in SKlauncher?](#can-i-use-mods-in-sklauncher)
   - [How do I install mods?](#how-do-i-install-mods)
+  - [How to uninstall SKlauncher?](#how-to-uninstall-sklauncher)
 - [⛏️ Minecraft related](#%EF%B8%8F-minecraft-related)
   - [Release 1.13 and above doesn't launch on Linux x86 (32-bits)](#release-113-and-above-doesnt-launch-on-linux-x86-32-bits)
   - [EXCEPTION_ACCESS_VIOLATION (0xc0000005) | Problematic frame: ig7icd64.dll](#exception_access_violation-0xc0000005--problematic-frame-ig7icd64dll)
@@ -32,6 +35,11 @@
 - Try in Incognito mode (Private / InPrivate).
 - Try in another browser like Internet Explorer, Microsoft Edge, etc.
   * It's possible to have problems if you use Mozilla Firefox.
+
+## Can I migrate my Other Launcher account to SKlauncher?
+- Yes, just make your SKlauncher account and when it asks for a username you type the same username you had in *Other Launcher*.
+  - Obviously it must be the same: going from *TheExample* to *theexample* isn't the same thing.
+- You won't lose anything because the UUID will remain the same (unless that *Other Launcher* has a different UUID system).
 
 ## I forgot my password
 - If you used the same email you use in Discord, you can click *Login with Discord*.
@@ -66,10 +74,16 @@
 - If you want to use your SKlauncher account: enable the Offline option and then type your username.
 - If you want to use your Minecraft account: currently only Mojang accounts are supported, Microsoft accounts aren't.
 
+## Why my skin/cape hasn't changed?
+- If there are no problems with the server (like the overload that occurred in August 2021) or problems with your connection:
+  - When you upload your skin/cape for the first time you should see the change instantly (if you already have the Launcher/Game open, you should close it).
+  - But when you want to change your skin/cape for the second, third, etc. time it may take a couple of hours to change (and it's even possible that the Launcher shows your old skin but inside the Game you already see the new one).
+- So if you saved the skin/cape properly (because you go back to the website and it shows you the new one), you don't have much else to do but wait.
+
 ## I installed an experimental version but it doesn't show up
-- Maybe the filenames are not the same as the ID, for example with the [1.18 Experimental Snapshot 3](https://www.minecraft.net/en-us/article/new-world-generation-java-available-testing): its ID is `1.18_experimental-snapshot-3` but the files and folders are `1_18_experimental-snapshot-3` (1.18 != 1_18)
-  * And of course, the solution in this case was renaming the `.json` and the folder to: `1.18_experimental-snapshot-3`
-- The other option may be that you incorrectly installed it. Using the same example as above, the folder structure should be: `.minecraft\versions\1.18_experimental-snapshot-3` inside this folder should be the `1.18_experimental-snapshot-3.json` and other files.
+- Maybe the filenames are not the same as the ID, for example with the [1.18 Experimental Snapshot 7](https://www.minecraft.net/en-us/article/new-world-generation-java-available-testing): its ID is `1.18_experimental-snapshot-7` but the files and folders are `1_18_experimental-snapshot-7` (1.18 != 1_18)
+  * And of course, the solution in this case was renaming the `.json` and the folder to: `1.18_experimental-snapshot-7`
+- The other option may be that you incorrectly installed it. Using the same example as above, the folder structure should be: `.minecraft\versions\1.18_experimental-snapshot-7` inside this folder should be the `1.18_experimental-snapshot-7.json` and other files.
 
 ## The Max RAM Usage is empty and there is nothing to choose from
 - You can add `-Xmx<size>[g|G|m|M|k|K]` to the *JVM Arguments*, for example: `-Xmx2048m` (2.0 GB)
@@ -94,6 +108,10 @@
 ## How do I install mods?
 - Hey, ask questions about SKlauncher. But in short: you need to start the game with the version you want to use mods (for example: Release 1.7.10), then close everything to install a Mod Loader (for example: Forge), start the game again BUT using the Mod Loader profile and finally you will be able to install the mods.
   * As it says above: it's the same as in Minecraft Launcher, the only difference is that now you're using a Launcher called SKlauncher.
+
+## How to uninstall SKlauncher?
+- Like [Where is Minecraft installed?](#where-is-minecraft-installed) says, these are the 2 folders that you will found. So you just have to delete them (as well as the `.exe` / `.jar` you use to run SKlauncher).
+  - If you want to be more precise and not delete the whole `.minecraft`, you should delete these things: `runtime`, `sklauncher` and `sklauncher-fx.jar` (you might like to read [this](#can-i-install-sklauncher-in-another-folder) in case there are different files).
 
 # ⛏️ Minecraft related
 - Problems and Questions with the game (everything that happens after pressing PLAY), such as: the game crashes with an error code.
