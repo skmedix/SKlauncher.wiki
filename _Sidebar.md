@@ -5,4 +5,5 @@
 
 ## 👨‍🏫 Base
 - **[🏡 Home](../wiki/Home)**
+- **[⚙️ Install Guide](../wiki/Install-Guide)**
 - **[🛠️ Frequently Asked Questions and Troubleshooting](../wiki/Frequently-Asked-Questions-and-Troubleshooting)**
