@@ -1,5 +1,6 @@
-| [![en-US](https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/gb.png)](../wiki/Home) | [![pl-PL](https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/pl.png)](../wiki/Strona-Główna) |
+| [<img src="https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/gb.png" width="75px">](../wiki/Home) | [<img src="https://raw.githubusercontent.com/hampusborgos/country-flags/main/png100px/pl.png" width="75px">](../wiki/Strona-Główna) |
 |:---:|:---:|
+| English | Polski |
 
 ***
 
