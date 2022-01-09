@@ -54,9 +54,13 @@
 ## This application requires a Java Runtime Environment
 - As the message says, you need to install *Java 8 Update 60* as minimum.
   - The best choice is [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/) ([Package: Full JDK](https://i.imgur.com/SETFmEa.gif)).
+- ⚠️ If you already have Java installed, you must uninstall it and then restart the PC in order to install the correct one.
+  - Unless you know how to use CMD commands and do something like this: `"C:\Programs\Java 8\bin\java.exe" -jar "C:\Games\Minecraft\SKlauncher.jar"`
 
 ## In your Java build - JavaFX library is missing
 - Some Java doesn't include JavaFX (for example, *AdoptOpenJDK*), so you'll have to install a Java that contains it: the best choice is [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/) ([Package: Full JDK](https://i.imgur.com/SETFmEa.gif)).
+- ⚠️ If you already have Java installed, you must uninstall it and then restart the PC in order to install the correct one.
+  - Unless you know how to use CMD commands and do something like this: `"C:\Programs\Java 8\bin\java.exe" -jar "C:\Games\Minecraft\SKlauncher.jar"`
 
 ## I double click the launcher file and nothing happens
 - Assuming you have installed [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/) ([Package: Full JDK](https://i.imgur.com/SETFmEa.gif)) and restarted the PC: try with the `.jar` file.
