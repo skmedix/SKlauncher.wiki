@@ -20,7 +20,7 @@
   - This is only to start the launcher, to play you can use a different Java or let SKlauncher download the required version.
 
 ## Which Java 8 should I use?
-- The ideal is to use **[Liberica Full JDK 8](https://bell-sw.com/pages/downloads/)** ([reference gif](https://i.imgur.com/SETFmEa.gif)), but you can use [Oracle Java](https://www.java.com/en/download/) or any other that contains JavaFX.
+- The ideal is to use **[Liberica Full JDK 8](https://bell-sw.com/pages/downloads/)** ([Package: Full JDK](https://i.imgur.com/SETFmEa.gif)), but you can use [Oracle Java](https://www.java.com/en/download/) or any other that contains JavaFX.
   - For example: AdoptOpenJDK doesn't contain JavaFX and you can't use it to start the launcher.
     - Unless you know what you are doing, ideally you should remove any Java you have installed, restart the PC and then install [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/).
 
@@ -32,13 +32,14 @@
 1. Install *Liberica Full JDK 8* with [all options](https://i.imgur.com/2d6agct.png) and restart the PC.
 2. Install *Liberica Full JDK 16* without [Setup JAVA_HOME, Associate .jar files and Create JavaSoft registry keys](https://i.imgur.com/rDBqvpk.png) and restart the PC.
 3. If everything is OK, SKlauncher will start without any problems.
-    - Note: if you open CMD and type `java.exe -version` you will see that it says 16. This means that commands like `java.exe -jar SKlauncher. jar` will use Java 16 and not Java 8 (but as `%JAVA_HOME%` points to Java 8, you can use `%JAVA_HOME%bin\java.exe -version` / `%JAVA_HOME%bin\java.exe -jar SKlauncher.jar`...but this matters to you if you know what you are going to use it for). :P
+    - Note: if you open CMD and type `java.exe -version` you will see that it says 16. This means that commands like `java.exe -jar SKlauncher.jar` will use Java 16 and not Java 8.
+      - If you know how to use CMD, I think your best option is to install Java 8 but the rest use the one that says ZIP (so you have only one Java installed while Java 16 would be used as `"C:\Programs\Java 16\bin\java.exe" -version`).
 
 # 🎲 SKlauncher
 - Everything you need to enjoy SKlauncher and play Minecraft: Java Edition.
 
 ## Register
-- Go to [SKlauncher](https://skmedix.pl/sklauncher) and click **[Register](https://skmedix.pl/sklauncher/register)**.
+- Go to [SKlauncher](https://skmedix.pl/sklauncher) and click **[Sign up](https://skmedix.pl/sklauncher/register)**.
   - ⚠️ Not necessary unless you want to have your own **Skin** and **Cape**.
 - Now you must type your **Email address** and a **Password**.
   - For now there is no [I forgot my password](Frequently-Asked-Questions-and-Troubleshooting#i-forgot-my-password) option, so don't forget what you wrote.
@@ -47,7 +48,7 @@
 - Done, now you have an **SKlauncher** account.
 
 ## Login
-- Go to [SKlauncher](https://skmedix.pl/sklauncher) and click **[Sign in](https://skmedix.pl/sklauncher/login)**.
+- Go to [SKlauncher](https://skmedix.pl/sklauncher) and click **[Log in](https://skmedix.pl/sklauncher/login)**.
 - Now you must type your **Email address** and the **Password** you used to register and click **Sign in**.
 - You will appear in **Profile Manager**, type the username you want to use and click **Create profile**.
   - ⚠️ The Username you type here will be the one you will use in the Launcher and in-game.
@@ -57,10 +58,10 @@
 ## Download
 - Go to [SKlauncher](https://skmedix.pl/sklauncher) and click **[Downloads](https://skmedix.pl/sklauncher/downloads)**.
 - Click on the one you want to download, in my case I prefer to use the one that says **Universal** (`.jar`) because it works on any Operating System.
-- Once downloaded you can close the Browser and go to the folder where you have `SKlauncher 3-beta.18.2.jar` downloaded (or whatever name it currently has).
+- Once downloaded you can close the Browser and go to the folder where you have `SKlauncher 3-beta.20.jar` downloaded (or whatever name it currently has).
 
 ## Launcher
-- Start the `SKlauncher 3-beta.18.2.jar` and wait for it to finish downloading everything you need.
+- Start the `SKlauncher 3-beta.20.jar` and wait for it to finish downloading everything you need.
 - Once finished, you will have a screen like this where you will type your data and click on **Log In**.
   - If you don't have **Premium**, you must check the **Offline** option and type your *SKlauncher Username*.
 
