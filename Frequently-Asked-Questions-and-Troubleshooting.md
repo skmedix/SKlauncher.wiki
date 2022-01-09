@@ -33,8 +33,8 @@
 ## I can't download SKlauncher: Loading... / Nothing appears
 - Disable any ad blockers and refresh the page.
 - Try in Incognito mode (Private / InPrivate).
-- Try in another browser like Internet Explorer, Microsoft Edge, etc.
-  * It's possible to have problems if you use Mozilla Firefox.
+- Try in another browser like Microsoft Edge, Google Chrome, etc.
+  * It's possible to have problems if you use Mozilla Firefox in InPrivate mode.
 
 ## Can I migrate my Other Launcher account to SKlauncher?
 - Yes, just make your SKlauncher account and when it asks for a username you type the same username you had in *Other Launcher*.
@@ -53,13 +53,13 @@
 
 ## This application requires a Java Runtime Environment
 - As the message says, you need to install *Java 8 Update 60* as minimum.
-  - The best choice is [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/).
+  - The best choice is [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/) ([Package: Full JDK](https://i.imgur.com/SETFmEa.gif)).
 
 ## In your Java build - JavaFX library is missing
-- Some Java doesn't include JavaFX (for example, *AdoptOpenJDK*), so you'll have to install a Java that contains it: the best choice is [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/).
+- Some Java doesn't include JavaFX (for example, *AdoptOpenJDK*), so you'll have to install a Java that contains it: the best choice is [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/) ([Package: Full JDK](https://i.imgur.com/SETFmEa.gif)).
 
 ## I double click the launcher file and nothing happens
-- Assuming you have installed [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/) and restarted the PC: try with the `.jar` file.
+- Assuming you have installed [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/) ([Package: Full JDK](https://i.imgur.com/SETFmEa.gif)) and restarted the PC: try with the `.jar` file.
   * Or any other *Java 8* containing *JavaFX* like [Oracle Java](https://www.java.com/en/download/) (for example, *AdoptOpenJDK* doesn't contain JavaFX).
 
 ## Launcher starts but closes or keeps loading forever
@@ -68,7 +68,7 @@
   - Delete `sklauncher` folder located in `.minecraft`
   - Delete `pl.skmedix.bootstrap.Bootstrap` folder located in `%APPDATA%`
   - Check that Java is allowed in your Firewall and Antivirus.
-  - Install [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/) and restart the PC.
+  - Install [Liberica Full JDK 8](https://bell-sw.com/pages/downloads/) ([Package: Full JDK](https://i.imgur.com/SETFmEa.gif)) and restart the PC.
 
 ## I can't log in
 - If you want to use your SKlauncher account: enable the Offline option and then type your username.
@@ -141,5 +141,5 @@
 
 ## Where are the logs located?
 - Launcher: `.minecraft\sklauncher\sklauncher.log`
-- Game: `.minecraft\crash-reports\crash-YYYY-MM-DD_HH.MM.SS-client.txt` and `.minecraft\logs\latest.log` (maybe `YYYY-MM-DD-#.log.gz` too)
+- Game: `.minecraft\crash-reports\crash-YYYY-MM-DD_HH.MM.SS-client.txt` and `.minecraft\logs\latest.log`
   * You can copy the logs content and paste it in [mclo.gs](https://mclo.gs/) / [Pastebin](https://pastebin.com/) (or [upload the files](https://support.discord.com/hc/en-us/articles/211866427-How-do-I-upload-images-and-GIFs-) directly to Discord). This way you send a link instead of a huge message.
