@@ -18,6 +18,7 @@
   - [Can I play the Demo mode using my Premium or my SKlauncher account?](#can-i-play-the-demo-mode-using-my-premium-or-my-sklauncher-account)
   - [Can I use mods in SKlauncher?](#can-i-use-mods-in-sklauncher)
   - [How do I install mods?](#how-do-i-install-mods)
+  - [How does Game Directory work?](#how-does-game-directory-work)
   - [How to uninstall SKlauncher?](#how-to-uninstall-sklauncher)
 - [⛏️ Minecraft related](#%EF%B8%8F-minecraft-related)
   - [Release 1.13 and above doesn't launch on Linux x86 (32-bits)](#release-113-and-above-doesnt-launch-on-linux-x86-32-bits)
@@ -50,6 +51,8 @@
 
 ## Can I install SKlauncher in another folder?
 - Yes, just start the Launcher with `--workDir` (for example in Windows: [`SKlauncher.exe --workDir "C:\Games\SKlauncher"`](https://i.imgur.com/T1HkqQc.png))
+  - Everything that should be in [.minecraft](#where-is-minecraft-installed) will now be in the `--workDir` path.
+    - You may be interested in modifying the [Game Directory](#how-does-game-directory-work).
 
 ## This application requires a Java Runtime Environment
 - As the message says, you need to install *Java 8 Update 60* as minimum.
@@ -112,6 +115,13 @@
 ## How do I install mods?
 - Hey, ask questions about SKlauncher. But in short: you need to start the game with the version you want to use mods (for example: Release 1.7.10), then close everything to install a Mod Loader (for example: Forge), start the game again BUT using the Mod Loader profile and finally you will be able to install the mods.
   * As it says above: it's the same as in Minecraft Launcher, the only difference is that now you're using a Launcher called SKlauncher.
+
+## How does Game Directory work?
+- Imagine it as the [--workDir](#can-i-install-sklauncher-in-another-folder) but only affecting the profile you're editing.
+  - Without modifying the Game Directory (points to [.minecraft](#where-is-minecraft-installed)): All your worlds, options, mods, etc. are in the same place.
+  - Modifying the Game Directory (points to the path you set - [reference image](https://i.imgur.com/Aj4k5hf.png)): Most files are still downloaded to your .minecraft, you will even have to install the Mod Loader (Forge / Fabric / Others) there. But the invididual mods (OptiFine / Sodium / Others), your options, your worlds, etc. will be separate.
+- If this "little explanation" and the reference image don't help you understand it, maybe you should try it yourself.
+  - Something simple, like switching from a new to an old version having changed all the new controls / options. In the old one you may see your options unchanged, but when you go back to the new one they're reset. This wouldn't happen if you've the Game Directory modified.
 
 ## How to uninstall SKlauncher?
 - Like [Where is Minecraft installed?](#where-is-minecraft-installed) says, these are the 2 folders that you will found. So you just have to delete them (as well as the `.exe` / `.jar` you use to run SKlauncher).
