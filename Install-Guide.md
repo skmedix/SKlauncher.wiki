@@ -13,7 +13,7 @@
 ***
 
 > ### **⚠️ Notice**
-> - **Linux** / **macOS** users please read [this](Frequently-Asked-Questions-and-Troubleshooting#im-a-linux-macos-user-what-should-i-do).
+> - **Linux** / **macOS** users please read [this](Frequently-Asked-Questions-and-Troubleshooting#im-a-linux--macos-user-what-should-i-do).
 >   * Think and read everything, don't panic.
 
 ***
