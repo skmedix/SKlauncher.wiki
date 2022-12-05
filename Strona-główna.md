@@ -1,6 +1,6 @@
 ## SKlauncher
-- Launcher [Minecraft'a: Java Edition](https://www.minecraft.net/en-us/store/minecraft-java-edition), który wspiera skiny, peleryny, mody i inne rzeczy! Dla posiadaczy kont Premium i Non-Premium.
-- Na wiki znajdziesz informacje takie jak [Często zadawane pytania i rozwiązywanie problemów](../wiki/Frequently-Asked-Questions-and-Troubleshooting).
+- Launcher [Minecraft'a: Java Edition](https://www.minecraft.net/en-us/store/minecraft-java-edition) dla posiadaczy kont Premium i Non-Premium, który wspiera skiny, peleryny, mody i inne rzeczy!
+  - Na wiki znajdziesz przeróżne informacje takie jak [Instrukcja Instalacji](../Install-Guide) (jak zainstalować Javę, zarejestrować się, zalogować, używać launchera etc.).
 
 > ⚠️ Informacja
 > - Użyj paska bocznego po prawej, aby zobaczyć więcej informacji.
@@ -17,7 +17,7 @@
 | Główki graczy na tabliście <sup>[4]</sup> | ❌ | ✔️ | ❌ | ❌ |
 | Wolny od wirusów | ✔️ | ✔️ | ❌<sup>[5]</sup> | ❓ |
 
-> <sup>[1] Launcher wymaga Javy 8 zawierającej JavaFX, ale aby uruchomić grę, launcher sam pobierze wymaganą wersję Javy.</sup>\
+> <sup>[1] Launcher wymaga Javy 11-19 albo Javy 8 zawierającej JavaFX, ale aby uruchomić grę, launcher sam pobierze wymaganą wersję Javy.</sup>\
 > <sup>[2] Skiny z Launchera Minecrafta są widoczne dla wszystkich, ale tylko użytkownicy premium mogą ich używać. Skiny z SKlauncher'a są widoczne tylko dla użytkowników używających SKlauncher'a (tak samo jak w przypadku TLauncher'a i innych launcherów). Podobnie jest z pelerynami, ale w Launcherze Minecrafta [nie każdy może ją otrzymać](https://minecraft.fandom.com/pl/wiki/Peleryny), podczas gdy w SKlauncherze każdy może sobie ją wybrać.</sup>\
 > <sup>[3] Jeżeli kupiłeś/aś [Minecraft'a: Java Edition](https://www.minecraft.net/pl-pl/store/minecraft-java-edition), posiadasz konto Premium. SKlauncher pozwala Ci je użyć (na razie tylko konta Mojang).</sup>\
 > <sup>[4] Bez modyfikowania gry. Vanilla i Mody będą działały poprawnie.</sup>\
