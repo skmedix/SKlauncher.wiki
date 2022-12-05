@@ -17,7 +17,7 @@
 | Tablist player heads <sup>[4]</sup> | ❌ | ✔️ | ❌ | ❌ |
 | Virus free | ✔️ | ✔️ | ❌<sup>[5]</sup> | ❓ |
 
-> <sup>[1] The Launcher needs a Java 8 containing JavaFX or Java 11-19. But to start the game, the Launcher will download the required Java version.</sup>\
+> <sup>[1] The Launcher needs a Java 11-19 or Java 8 containing JavaFX. But to start the game, the Launcher will download the required Java version.</sup>\
 > <sup>[2] Minecraft Launcher skins are visible to everyone (but only Premium users can use one), SKlauncher skins are only visible to users using SKlauncher (the same goes for TLauncher and Other Launchers). It's the same story with the capes, but in Minecraft Launcher [not everyone can get one](https://minecraft.fandom.com/wiki/Cape#Obtaining) while in SKlauncher everyone can choose one.</sup>\
 > <sup>[3] If you bought [Minecraft: Java Edition](https://www.minecraft.net/en-us/store/minecraft-java-edition), you are Premium. SKlauncher allows you to use your [Premium credentials](../wiki/Frequently-Asked-Questions-and-Troubleshooting#whats-the-difference-between-premium-microsoft-and-non-premium-offline).</sup>\
 > <sup>[4] Without modifying the game, Vanilla and Mods will continue to work as usual.</sup>\
