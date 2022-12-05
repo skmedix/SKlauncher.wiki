@@ -2,6 +2,9 @@
 - Launcher [Minecraft'a: Java Edition](https://www.minecraft.net/en-us/store/minecraft-java-edition), który wspiera skiny, peleryny, mody i inne rzeczy! Dla posiadaczy kont Premium i Non-Premium.
 - Na wiki znajdziesz informacje takie jak [Często zadawane pytania i rozwiązywanie problemów](../wiki/Frequently-Asked-Questions-and-Troubleshooting).
 
+> ⚠️ Informacja
+> - Użyj paska bocznego po prawej, aby zobaczyć więcej informacji.
+
 ## Tabela porównawcza
 |  | Launcher Minecrafta | SKlauncher | TLauncher | Inne launchery |
 |---|:---:|:---:|:---:|:---:|
