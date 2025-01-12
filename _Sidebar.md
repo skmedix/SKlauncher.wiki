@@ -1,1 +1,0 @@
-Visit [docs.skmedix.pl](https://docs.skmedix.pl)
