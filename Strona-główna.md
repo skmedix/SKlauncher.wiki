@@ -1,2 +1,2 @@
 <h2 align="center">🚚 Przeprowadziliśmy się!</h2>
-<p align="center">Wiki SKlaunchera jest teraz pod adresem <a href="https://docs.skmedix.pl/">docs.skmedix.pl</a><br>Ta stona jest dostępna pod: <br><a href="https://docs.skmedix.pl/">🏡 Strona główna</a></p> (Tylko w języku Angielskim)
+<p align="center">Wiki SKlaunchera jest teraz pod adresem <a href="https://docs.skmedix.pl/">docs.skmedix.pl</a><br>Ta stona jest dostępna pod: <br><a href="https://docs.skmedix.pl/">🏡 Strona główna</a> (Tylko w języku Angielskim)</p>
