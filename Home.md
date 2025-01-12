@@ -1,1 +1,2 @@
-sklauncher's wiki has been moved to [docs.skmedix.pl](https://docs.skmedix.pl)
+<h2 align="center">🚚 We've moved!</h2>
+<p align="center">The SKlauncher Wiki is now on <a href="https://docs.skmedix.pl/">docs.skmedix.pl</a><br>Please find this page in its new home:<br><a href="https://docs.skmedix.pl/">🏡 Home</a></p>
